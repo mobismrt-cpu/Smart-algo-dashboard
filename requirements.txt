@@ -1,6 +1,7 @@
 streamlit
+dhanhq
 pandas
+numpy
 yfinance
 plotly
 streamlit-autorefresh
-dhanhq
